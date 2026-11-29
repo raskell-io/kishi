@@ -1,0 +1,10 @@
+// Cloudflare Worker that serves the built site (static assets only).
+// CI deploys it with `wrangler deploy` after the build; see .github/workflows.
+{
+  "name": "kishi-raskell-io",
+  "compatibility_date": "2026-11-27",
+  "assets": { "directory": "./dist", "not_found_handling": "none" },
+  "routes": [
+    { "pattern": "kishi.raskell.io", "custom_domain": true }
+  ]
+}
