@@ -1,8 +1,7 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/kishi-lockup-light.svg">
-    <img src="docs/brand/kishi-lockup-dark.svg" alt="kishi" height="64">
-  </picture>
+  <a href="https://kishi.raskell.io">
+    <img src=".github/assets/banner.png" alt="Kishi: chess, shogi and Go on your own device, with engines in Rust and WebAssembly." width="100%">
+  </a>
 </p>
 
 <p align="center"><b>Chess, shogi and Go against engines written in Rust, compiled to WebAssembly, running on your device.</b><br>
